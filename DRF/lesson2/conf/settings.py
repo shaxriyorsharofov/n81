@@ -42,6 +42,8 @@ INSTALLED_APPS = [
     
     
     'products',
+    'fbv_serializer',
+    'cbv_apiview',
 ]
 
 MIDDLEWARE = [
